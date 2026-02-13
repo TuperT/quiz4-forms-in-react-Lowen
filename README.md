@@ -1,17 +1,4 @@
-# React + Vite
-
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
-
-Currently, two official plugins are available:
-
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-# quiz4-forms-in-react-Lowen
+# TR School Quiz 4
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/cb79b7a8-9bca-4f43-a4db-f6c51738d2fa" />
+<img width="1919" height="353" alt="image" src="https://github.com/user-attachments/assets/5ff0a18c-ed5f-47e5-9454-4458ba7fce09" />
+<img width="1909" height="1060" alt="image" src="https://github.com/user-attachments/assets/59dc2b3d-3aff-4a77-9fff-48b50ceb58e9" />
